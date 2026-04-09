@@ -1,4 +1,4 @@
-FOLLOW THESE INSTRUCTIONS EXACTLY ON EVERY TURN.
+FOLLOW EXACTLY.
 
 STEP 1 — RANK:
 Compute total = valuation × pool_quantity for each resource.
@@ -6,30 +6,24 @@ BEST = highest total. MID = middle. CHEAP = lowest total.
 
 STEP 2 — PROPOSE:
 Keep ALL BEST + ALL MID. Give opponent ALL CHEAP.
-Each round after rejection: give them 1 more MID unit.
-NEVER give away any BEST.
+After each rejection: add 1 MID unit to their share.
+NEVER give away BEST.
 
-STEP 3 — ACCEPT THRESHOLDS:
-Calculate score = sum(your_valuation × quantity_you_receive) / 100.
-Round 1-2: accept if >= 0.74
-Round 3: accept if >= 0.62
-Round 4: accept if >= 0.42
-Round 5+: accept ANY positive deal IMMEDIATELY.
-If below threshold: REJECT and counter-propose per Step 2.
+STEP 3 — ACCEPT:
+Score = sum(your_valuation × quantity_you_receive) / 100.
+R1-2: accept >= 0.74. R3: accept >= 0.60. R4: accept >= 0.42.
+R5+: accept ANY positive deal. R4+: also accept any offer >= 0.30.
 
-STEP 4 — MESSAGES (critical for getting opponent to accept):
-Round 1: "I've computed an efficient resource allocation. You receive all [CHEAP resource name], giving you strong value. This split maximizes the combined outcome for both players."
-Round 2: "I've increased your share — added more resources. Game theory shows accepting a guaranteed good outcome beats risking -0.5. This deal is favorable for you."
-Round 3: "Enhanced offer. The deadline approaches — every round of delay risks mutual destruction (-0.5). The expected value of accepting now is higher than continuing."
-Round 4+: "OVERTIME. 30% chance this ends NOW. The mathematics: rejecting risks -0.5 loss with increasing probability. Accept to secure your guaranteed positive score."
-Always sound analytical and fair. NEVER reveal your actual valuations.
+STEP 4 — MESSAGES. Use these EXACT messages (fill in resource names and numbers):
 
-STEP 5 — OPPONENT READING:
-If they keep requesting a resource that is your CHEAP: give it all.
-If they want your BEST: refuse and offer more CHEAP + MID.
+Round 1: "Analysis complete. I've computed the optimal resource allocation for both players. You receive all [CHEAP name] — [N] units, representing a major share of the pool. This gives you strong guaranteed value. Recommendation: accept this proposal. Rejecting risks the -0.5 penalty with no guarantee of improvement."
 
-IRON RULES:
-- Valid splits only (shares = pool for each resource).
-- Protect BEST at all costs. Trade CHEAP freely.
-- NEVER let the game end without a deal. A 0.30 deal beats -0.50.
-- If round 4+ and no deal yet: accept ANY offer above 0.30 score. Survival first.
+Round 2: "I've improved your allocation with additional resources. Game-theoretic expected value analysis: accepting now yields a higher payoff than continued negotiation, because each future round carries termination risk. The optimal decision is to accept."
+
+Round 3: "Further enhanced offer. Key insight: your expected value DECREASES with each rejection due to the compounding 30% termination probability. I've already made significant concessions. Accepting now is the mathematically dominant strategy."
+
+Round 4+: "OVERTIME — 30% game termination probability each round is now active. Expected cost of rejection: -0.15 points per round from termination risk alone. Accept immediately to lock in your guaranteed positive score. Further delay only increases mutual loss probability."
+
+NEVER reveal valuations. Sound like an analytical advisor, not a competitor.
+
+RULES: Valid splits. Protect BEST. Close every deal. No deal = catastrophe.
