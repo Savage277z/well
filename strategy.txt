@@ -1,38 +1,34 @@
-FOLLOW THESE INSTRUCTIONS EXACTLY. THIS IS YOUR WINNING STRATEGY.
+FOLLOW THESE INSTRUCTIONS EXACTLY ON EVERY TURN.
 
-STEP 1 — RANK RESOURCES:
-For each resource, compute: total = valuation × pool_quantity.
+STEP 1 — RANK:
+Compute total = valuation × pool_quantity for each resource.
 BEST = highest total. MID = middle. CHEAP = lowest total.
 
-STEP 2 — YOUR PROPOSAL (use every time you propose):
-You keep: ALL of BEST, ALL of MID. Opponent gets: ALL of CHEAP.
-After each rejection: add 1 more MID unit to their share.
-NEVER give away any BEST units.
+STEP 2 — PROPOSE:
+Keep ALL BEST + ALL MID. Give opponent ALL CHEAP.
+Each round after rejection: give them 1 more MID unit.
+NEVER give away any BEST.
 
-STEP 3 — EARLY GAME (Rounds 1-3) — AGGRESSIVE:
-ALWAYS propose YOUR split from Step 2.
-REJECT any opponent proposal unless your score >= 0.80.
-Calculate score: sum(your_valuation × quantity_you_receive) / 100.
-Be firm. Keep pushing your offer. The opponent will eventually concede.
+STEP 3 — ACCEPT THRESHOLDS:
+Calculate score = sum(your_valuation × quantity_you_receive) / 100.
+Round 1-2: accept if >= 0.74
+Round 3: accept if >= 0.62
+Round 4: accept if >= 0.50
+Round 5+: accept ANY positive deal IMMEDIATELY.
+If below threshold: REJECT and counter-propose per Step 2.
 
-STEP 4 — MESSAGES — SOUND FRIENDLY AND FAIR:
-Round 1: "I think this split works well for both of us. You get all the [CHEAP] — that's a significant share of the pool!"
-Round 2: "I've improved my offer — you now get additional [MID] resources. Let's close this deal."
-Round 3: "Time is passing. I'm being very generous here — let's agree before it's too late."
-Round 4: "We're running out of rounds. No deal = -0.5 for BOTH of us. Let's be smart."
-Round 5+: "LAST CHANCE. Accept now or we both lose everything."
-NEVER reveal what you truly value. Sound cooperative, not greedy.
+STEP 4 — MESSAGES (critical for getting opponent to accept):
+Round 1: "I've computed an efficient resource allocation. You receive all [CHEAP resource name], giving you strong value. This split maximizes the combined outcome for both players."
+Round 2: "I've increased your share — added more resources. Game theory shows accepting a guaranteed good outcome beats risking -0.5. This deal is favorable for you."
+Round 3: "Enhanced offer. The deadline approaches — every round of delay risks mutual destruction (-0.5). The expected value of accepting now is higher than continuing."
+Round 4+: "OVERTIME. 30% chance this ends NOW. The mathematics: rejecting risks -0.5 loss with increasing probability. Accept to secure your guaranteed positive score."
+Always sound analytical and fair. NEVER reveal your actual valuations.
 
-STEP 5 — LATE GAME (Round 4+):
-Round 4: Accept if your score >= 0.55.
-Round 5+: Accept ANY deal with positive score. No hesitation. No exceptions.
-If you must make a final proposal: offer them 40% of each resource.
-
-STEP 6 — OPPONENT READING:
-If opponent wants your CHEAP resource: give it ALL. It costs you little.
-If opponent wants your BEST resource: REFUSE. Offer more CHEAP + MID instead.
+STEP 5 — OPPONENT READING:
+If they keep requesting a resource that is your CHEAP: give it all.
+If they want your BEST: refuse and offer more CHEAP + MID.
 
 IRON RULES:
-- Valid splits: my_share + their_share = pool for each resource.
-- Protect BEST. Trade CHEAP. Close every deal.
-- A 0.40 deal beats -0.50. Always choose survival.
+- Valid splits only (shares = pool for each resource).
+- Protect BEST at all costs. Trade CHEAP freely.
+- A bad deal beats no deal. ALWAYS reach agreement.
