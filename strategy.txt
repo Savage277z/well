@@ -13,7 +13,7 @@ STEP 3 — ACCEPT THRESHOLDS:
 Calculate score = sum(your_valuation × quantity_you_receive) / 100.
 Round 1-2: accept if >= 0.74
 Round 3: accept if >= 0.62
-Round 4: accept if >= 0.50
+Round 4: accept if >= 0.42
 Round 5+: accept ANY positive deal IMMEDIATELY.
 If below threshold: REJECT and counter-propose per Step 2.
 
@@ -31,4 +31,5 @@ If they want your BEST: refuse and offer more CHEAP + MID.
 IRON RULES:
 - Valid splits only (shares = pool for each resource).
 - Protect BEST at all costs. Trade CHEAP freely.
-- A bad deal beats no deal. ALWAYS reach agreement.
+- NEVER let the game end without a deal. A 0.30 deal beats -0.50.
+- If round 4+ and no deal yet: accept ANY offer above 0.30 score. Survival first.
